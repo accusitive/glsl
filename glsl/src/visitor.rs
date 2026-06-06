@@ -1206,6 +1206,7 @@ macro_rules! make_host_trait {
             syntax::SimpleStatement::CaseLabel(cl) => cl.$mthd_name(visitor),
             syntax::SimpleStatement::Iteration(i) => i.$mthd_name(visitor),
             syntax::SimpleStatement::Jump(j) => j.$mthd_name(visitor),
+            syntax::SimpleStatement::Preprocessor(p) => p.$mthd_name(visitor)
           }
         }
       }

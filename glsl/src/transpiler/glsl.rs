@@ -1351,6 +1351,7 @@ where
     syntax::SimpleStatement::CaseLabel(ref cl) => show_case_label(f, cl),
     syntax::SimpleStatement::Iteration(ref i) => show_iteration_statement(f, i),
     syntax::SimpleStatement::Jump(ref j) => show_jump_statement(f, j),
+    syntax::SimpleStatement::Preprocessor(ref p) => show_preprocessor(f, p),
   }
 }
 

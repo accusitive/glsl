@@ -1312,9 +1312,9 @@ pub fn simple_statement(i: &str) -> ParserResult<syntax::SimpleStatement> {
     map(selection_statement, syntax::SimpleStatement::Selection),
     map(declaration, syntax::SimpleStatement::Declaration),
     map(expr_statement, syntax::SimpleStatement::Expression),
+    map(preprocessor, syntax::SimpleStatement::Preprocessor),
   ))(i)
 }
-
 /// Parse an expression statement.
 pub fn expr_statement(i: &str) -> ParserResult<syntax::ExprStatement> {
   terminated(terminated(opt(expr), blank), char(';'))(i)
